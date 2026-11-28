@@ -1,0 +1,20 @@
+name: dfcarbon
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - gdal
+  - geopandas
+  - shapely
+  - pyproj
+  - rasterio
+  - rioxarray
+  - pdal
+  - python-pdal
+  - laspy
+  - lazrs-python
+  - numpy
+  - pandas
+  - matplotlib-base
+  - ipykernel
+  - pyyaml
