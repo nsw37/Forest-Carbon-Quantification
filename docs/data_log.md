@@ -17,3 +17,7 @@ NAIP imagery for loblolly AOI. Taken 05/02/2024 Imagery ID: M_3507908_NW_17_060_
 ### Loblolly AOI Soil
 **Downloaded 11/27/2026**
 Soil download from NRCS Box download, USDA gSSURGO Geodatabase for North Carolina. Data last modified 9/25/2026. Clipped to loblolly AOI.
+
+### Forest Inventory Data
+**Downloaded 11/30/2026**
+Tree inventory data downloaded from FIA Data Mart for DBH data approximations. Source: https://apps.fs.usda.gov/fia/datamart/datamart.html

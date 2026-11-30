@@ -1,0 +1,8 @@
+,0
+a,0.6785564356446724
+b,0.8583941939883145
+sigma,0.22241883855431302
+n_trees,168
+n_plots,15
+filter,"NC Piedmont (231A), all origins"
+cv_rmse_cm,4.81266148779356
