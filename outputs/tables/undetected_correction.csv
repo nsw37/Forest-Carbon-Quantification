@@ -1,0 +1,11 @@
+,0
+n_reference_conditions,35.0
+missed_share,0.103
+missed_share_lo95,0.082
+missed_share_hi95,0.126
+AGC_detected_Mg_per_ha,62.941
+AGC_corrected_Mg,1044.045
+AGC_corrected_Mg_per_ha,70.146
+FIA_benchmark_median_Mg_per_ha,99.822
+FIA_benchmark_q25,64.44
+FIA_benchmark_q75,125.305
