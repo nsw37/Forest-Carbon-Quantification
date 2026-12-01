@@ -1,0 +1,8 @@
+,sd_Mg_C_per_ha,share_of_variance_%
+DBH model: between-stand offset,29.1,97.9
+Lidar: height under-read + crown merging (assumed),3.6,1.5
+"Dead wood, litter, understory (FIA)",1.5,0.3
+DBH model: coefficients,1.1,0.1
+Missed-tree share (FIA),1.1,0.1
+DBH model: tree-to-tree scatter,0.6,0.0
+Root:shoot ratio (FIA),0.1,0.0
