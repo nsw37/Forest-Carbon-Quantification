@@ -124,7 +124,7 @@ The full list of limitations can be viewed in notebook 02, Section 8.
 The complete reference list is in notebook 02, Section 9.
 
 ## AI Usage
-This project was completed with the assitance of Claude and VS Code's inline Cowork assistant. All decisions and analysis are my own.
+This project was completed with the assitance of Claude and VS Code's inline Cowork assistant for code assistance. All decisions and analyses are my own.
 
 ## License and data use
 
