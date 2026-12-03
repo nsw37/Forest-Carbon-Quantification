@@ -1,0 +1,11 @@
+,MC_mean_Mg_C_ha,lo95_Mg_C_ha,hi95_Mg_C_ha,MC_mean_Mg_C_stand,MC_mean_Mg_CO2e_stand,deterministic_Mg_C_ha
+"Live trees, aboveground",84.1,41.8,158.0,1252.1,4590.9,70.1
+"Live trees, belowground",18.5,9.3,34.7,275.2,1009.1,15.4
+Understory vegetation,3.6,3.6,3.6,53.1,194.9,3.6
+Standing dead,1.9,0.7,3.4,29.0,106.3,2.0
+Down dead wood,21.7,19.1,24.0,322.4,1182.3,21.7
+Litter / forest floor,8.8,8.5,9.1,131.0,480.4,8.8
+TOTAL vegetation + dead wood + litter,138.6,87.9,229.5,2062.9,7563.9,121.6
+Soil 0–30 cm (gSSURGO),,,,230.0,843.2,15.5
+Soil 0–100 cm (gSSURGO),,,,412.9,1514.1,27.7
+"Soil 0–100 cm (FIA modeled, matched plots)",,,,1177.0,4315.5,79.1
