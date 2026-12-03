@@ -223,8 +223,10 @@ __marimo__/
 .streamlit/secrets.toml
 
 # --- Data (rebuilt by scripts; never committed) ---
+data/aoi/**
 data/raw/**
 data/processed/**
 !data/raw/**/
 !data/processed/**/
+!data/aoi/**/
 !data/**/.gitkeep
