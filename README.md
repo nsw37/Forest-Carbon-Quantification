@@ -18,6 +18,8 @@ lidar to estimate carbon with high precision.
 | Live trees, aboveground | 84.1 (41.8–158.0) | | |
 | Soil organic carbon, 0–30 cm (reported separately) | 15.5 | 230 | 843 |
 
+![Crown identification](outputs/figures/tree_detection_check.png)
+
 - **One source dominates the uncertainty:** the stand-level offset in the height→DBH relationship explains
   **97.9 %** of the variance in the stand total.
 - **Measuring DBH directly would cut the uncertainty about 9-fold**, from ±51 % to ±5.7 %. This is the gap
